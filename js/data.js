@@ -70,102 +70,10 @@ window.PORTFOLIO = {
       context: "A 60-minute Grade 8 TLE (Cookery) 4 A's lesson plan on identifying, classifying, and maintaining kitchen tools and equipment was created with SMART objectives, hands-on sorting and cooking scenario activities, Socratic discussion, a 5-item quiz, and a home kitchen audit.",
       reflection: "Drafting the 4 A's lesson plan with Gemini made it much easier to turn broad curriculum competencies into clear, time-boxed classroom activities and aligned assessments. Rather than starting from a blank page, I could focus on refining pedagogical flow, checking that every activity supported the learning targets, and tailoring examples to Grade 8 learners — while still reviewing and verifying every detail so the lesson matched actual classroom realities and standards.",
       media: {
-        type: "lesson-plan",
-        download: { label: "Download lesson plan (.docx)", href: "assets/docs/pck2-lp-jabal.docx" },
-        plan: {
-          header: "Detailed Lesson Plan in Technology and Livelihood Education (TLE)",
-          sub: "Grade 8 | Commercial Cooking / Cookery | The 4 A's Approach",
-          meta: [
-            ["Grade level and subject", "Grade 8 — Technology and Livelihood Education (Cookery)"],
-            ["Topic / lesson", "Identification, Classification, and Maintenance of Kitchen Tools and Equipment"],
-            ["Time frame", "60 minutes (1 period)"],
-            ["Target audience", "Grade 8 Junior High School students"]
-          ],
-          objectivesIntro: "At the end of the 60-minute lesson, 85% of Grade 8 students are expected to achieve the following performance targets with at least 80% proficiency:",
-          objectives: [
-            ["Cognitive (knowledge)", "Identify and classify at least 10 kitchen tools and equipment based on their specific functions, material composition, and operational uses in culinary tasks."],
-            ["Psychomotor (skills)", "Demonstrate proper selection, handling, and operation of basic kitchen tools and equipment through a hands-on culinary simulation activity."],
-            ["Affective (attitude and values)", "Appreciate the importance of correct tool utilization, workplace safety, and proper maintenance hygiene by demonstrating active participation and meticulous care during group operations."]
-          ],
-          subject: [
-            ["Topic", "Kitchen Tools and Equipment (types, uses, and care)"],
-            ["Sub-topics", "Measuring Tools, Cutting Tools, Preparation Tools, Cooking Equipment, and Cleaning/Sanitation"],
-            ["Curriculum reference", "K to 12 TLE — Commercial Cooking Exploratory Course Curriculum Guide (Grade 7/8), Module 1"],
-            ["Instructional materials", "Actual kitchen tools (chef's knife, measuring cups/spoons, whisk, cutting board, spatula, pan), visual flashcards, PowerPoint presentation, Mystery Box prop kit, student activity sheets, evaluation rubrics"],
-            ["Teaching strategy", "4 A's inquiry-based learning model (Activity, Analysis, Abstraction, Application) with collaborative group learning"]
-          ],
-          procedures: [
-            {
-              phase: "Preliminary activities",
-              time: "7 minutes",
-              items: [
-                "Daily routine: opening prayer and greetings, classroom sanitation and physical layout check, attendance verification and student readiness check.",
-                "Motivation — Chef's Mystery Box Challenge: the teacher presents a sealed box with 5 actual kitchen items (wire whisk, measuring spoon set, peeler, tongs, garlic press). Two blindfolded volunteers have 15 seconds to touch, feel, and identify one item each.",
-                "Prompt questions: How did you identify the item without looking? What is its main purpose in cooking standard dishes?"
-              ]
-            },
-            {
-              phase: "1st A — Activity: Tool Relay and Sorting Station",
-              time: "10 minutes",
-              items: [
-                "Divide the class into 4 groups (Team Slicers, Team Measurers, Team Mixers, Team Cookers). Each team receives a tray of 8 flashcards or realia representing kitchen tools and equipment.",
-                "Station banners around the room: (1) Measuring, (2) Cutting and Preparing, (3) Cooking Equipment, (4) Cleaning/Sanitizing.",
-                "Teams analyze each item and place it in the correct Station Box within 5 minutes. Each team names a Presenter to justify 2 placements to the class."
-              ]
-            },
-            {
-              phase: "2nd A — Analysis: Deconstructing Tool Functions",
-              time: "12 minutes",
-              items: [
-                "Guided Socratic discussion: Why did Group 1 place the liquid measuring cup under Measuring Tools instead of Preparation Tools? What structural difference exists between a liquid and a dry measuring cup?",
-                "What could happen to a recipe if you use a table spoon instead of a standardized measuring spoon? How do materials (stainless steel, aluminum, plastic) affect durability and food safety?",
-                "Teacher's synthesis: kitchen tools are intentionally designed around ergonomic principles, material chemistry, and specific culinary functions."
-              ]
-            },
-            {
-              phase: "3rd A — Abstraction: Culinary Essentials and Taxonomy",
-              time: "15 minutes",
-              items: [
-                "Interactive discussion and slide presentation on the main classifications of kitchen equipment (see the table below).",
-                "Key maintenance principles, the 3 S's: Sanitize — wash with warm soapy water and sanitize after every contact with raw produce or meat. Store — keep tools in dedicated, dry racks; store knives in blocks or on magnetic strips. Safekeep — inspect cords on electrical equipment and sharpen bladed tools regularly."
-              ]
-            },
-            {
-              phase: "4th A — Application: Kitchen Scenario Practical Simulation",
-              time: "10 minutes",
-              items: [
-                "Each group draws a Recipe Scenario Card and arranges the exact set of tools needed on its workbench within 4 minutes.",
-                "Scenario 1 — Fluffy Pancake: dry and liquid measuring cups, whisk, mixing bowl, pan, scraper. Scenario 2 — Fresh Vegetable Salad: chef's knife, cutting board, peeler, colander, salad tongs.",
-                "Peer evaluation with a quick 3-item checklist: tool appropriateness, safety placement, hygiene compliance."
-              ]
-            }
-          ],
-          taxonomy: [
-            ["Measuring tools", "Dry measuring cups, liquid measuring glass, measuring spoons, culinary scale", "Provides exact volume or weight measurements. Level off; never pack flour unless specified."],
-            ["Cutting tools", "Chef's knife, paring knife, kitchen shears, color-coded cutting board", "Slicing, chopping, and trimming. Use wood or polyethylene boards to prevent blade dulling."],
-            ["Preparation and mixing tools", "Whisk, rubber scraper, colander, utility bowl, peeler", "Blending, combining, washing, and preparing ingredients before heat is applied."],
-            ["Cooking and heating equipment", "Range, oven, stockpot, skillet or frying pan, steamer", "Applies thermal energy to cook food. Needs strict safety adherence and temperature monitoring."]
-          ],
-          evaluationIntro: "A 5-item formative quiz (6 minutes) checks individual mastery:",
-          quiz: [
-            ["Q1", "Which tool is specifically designed to measure small amounts of liquid or dry ingredients like baking powder?", "Measuring spoon set"],
-            ["Q2", "What equipment uses enclosed heat to bake, roast, or dry food items?", "Oven"],
-            ["Q3", "To prevent cross-contamination between raw chicken and ready-to-eat vegetables, what practice should be followed regarding cutting boards?", "Use color-coded cutting boards"],
-            ["Q4", "Classify the wire whisk into its primary functional category.", "Preparation / mixing tool"],
-            ["Q5", "Why should wooden kitchen tools not be submerged in water for long periods?", "Prevents water absorption and bacterial growth"]
-          ],
-          assignment: [
-            "Home kitchen audit: take an inventory of 5 kitchen tools in your home kitchen and fill out the Home Kitchen Tool Maintenance Checklist, noting material, present condition, and recommended maintenance action.",
-            "Advance reading: Module 2 on Mensuration and Calculations in Commercial Cooking (pages 15–22)."
-          ],
-          references: [
-            "Department of Education (DepEd). (2016). K to 12 Technology and Livelihood Education Learning Module: Commercial Cooking (Exploratory Course for Grade 7 & 8). Pasig City, Philippines.",
-            "Bloom, B. S. (Ed.). (1956). Taxonomy of Educational Objectives: The Classification of Educational Goals. Handbook I: Cognitive Domain. New York: David McKay Co Inc.",
-            "Gisslen, W. (2018). Professional Cooking (9th ed.). Hoboken, NJ: John Wiley & Sons, Inc.",
-            "Technical Education and Skills Development Authority (TESDA). (2021). Training Regulations for Cookery NC II. Taguig City, Philippines.",
-            "Lillicrap, D., & Cousins, J. (2014). Food and Beverage Service (9th ed.). London: Hodder Education."
-          ]
-        }
+        type: "pdf",
+        src: "assets/docs/pck2-lp-jabal.pdf",
+        label: "Grade 8 TLE Detailed Lesson Plan — Cookery (PDF)",
+        downloadDocx: { label: "Download (.docx)", href: "assets/docs/pck2-lp-jabal.docx" }
       }
     },
     {

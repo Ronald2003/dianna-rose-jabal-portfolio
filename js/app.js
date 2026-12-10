@@ -134,6 +134,18 @@
     switch (m.type) {
       case "lesson-plan":
         return lessonPlanHtml(m);
+      case "pdf":
+        return `<div class="pdf-wrap">
+          <div class="pdf-head">
+            <span class="pdf-title">${esc(m.label || "Document (PDF)")}</span>
+            <div class="pdf-actions">
+              <a class="pdf-link" href="${esc(m.src)}" target="_blank" rel="noopener noreferrer">Open Fullscreen</a>
+              <a class="btn btn--line btn--small" href="${esc(m.src)}" download>Download PDF</a>
+              ${m.downloadDocx ? `<a class="btn btn--maroon btn--small" href="${esc(m.downloadDocx.href)}" download>${esc(m.downloadDocx.label)}</a>` : ""}
+            </div>
+          </div>
+          <iframe class="pdf-frame" src="${esc(m.src)}#view=FitH" title="${esc(a.title)} PDF preview" loading="lazy"></iframe>
+        </div>`;
       case "before-after":
         return `<div class="pair">
           <figure><img src="${esc(m.before.src)}" alt="${esc(m.before.alt)}"><figcaption>${esc(m.before.label)}</figcaption></figure>
